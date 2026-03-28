@@ -1,0 +1,13 @@
+.idea/
+.DS_Store/
+.venv/
+
+**/__pycache__/**
+
+**/.ipynb_checkpoints/
+.DS_Store
+/side-projects/fall-detection/data/
+/side-projects/fall-detection/falldata/
+/side-projects/fall-detection/models/
+/models/
+/side-projects/fall-detection/train/

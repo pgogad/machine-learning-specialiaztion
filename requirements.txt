@@ -1,0 +1,10 @@
+scikit-learn
+supervision
+tqdm
+tensorflow==2.20.0
+notebook
+numpy==2.2.6
+opencv-python
+matplotlib
+ultralytics
+urllib3
